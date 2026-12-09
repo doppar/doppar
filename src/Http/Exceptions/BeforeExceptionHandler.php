@@ -2,7 +2,7 @@
 
 namespace App\Http\Exceptions;
 
-use Phaseolies\Error\Contracts\ErrorHandlerInterface;
+use Doppar\Faultline\Contracts\ErrorHandlerInterface;
 use Throwable;
 
 class BeforeExceptionHandler implements ErrorHandlerInterface
