@@ -1,5 +1,14 @@
 # Release Notes
 
+## v4.3.0 - 2026-12-15
+
+### What's Changed
+
+* ci: test on PHP 8.6 by [@techmahedy](https://github.com/techmahedy) in https://github.com/doppar/doppar/pull/69
+* Move error handling into the doppar/faultline package by [@techmahedy](https://github.com/techmahedy) in https://github.com/doppar/doppar/pull/70
+
+**Full Changelog**: https://github.com/doppar/doppar/compare/v4.2.0...v4.3.0
+
 ## v4.2.0 - 2026-11-04
 
 ### What's Changed
@@ -232,7 +241,7 @@ What's new: https://doppar.com/versions/4.x/releases
 
 ### What's Changed
 
-* [Composer] Always use latest framework version by [@rrr63](https://github.com/rrr63) in https://github.com/doppar/doppar/pull/24
+* \[Composer\] Always use latest framework version by [@rrr63](https://github.com/rrr63) in https://github.com/doppar/doppar/pull/24
 
 ### New Contributors
 
@@ -265,7 +274,7 @@ What's new: https://doppar.com/versions/4.x/releases
 
 ### What's Changed
 
-* Introducing [odo] template engine for doppar by [@techmahedy](https://github.com/techmahedy) in https://github.com/doppar/doppar/pull/19
+* Introducing \[odo\] template engine for doppar by [@techmahedy](https://github.com/techmahedy) in https://github.com/doppar/doppar/pull/19
 
 **Full Changelog**: https://github.com/doppar/doppar/compare/v3.0.0-beta.3...v3.0.0-beta.4
 
@@ -371,7 +380,7 @@ Better Maintainability: Centralized exclusion list for sensitive fields.
 ```
 ### What's Changed
 
-* [feat] before-exception hook for improved exception logging by [@techmahedy](https://github.com/techmahedy) in https://github.com/doppar/doppar/pull/10
+* \[feat\] before-exception hook for improved exception logging by [@techmahedy](https://github.com/techmahedy) in https://github.com/doppar/doppar/pull/10
 
 **Full Changelog**: https://github.com/doppar/doppar/compare/2.5.6-beta.1...2.5.6-beta.2
 
