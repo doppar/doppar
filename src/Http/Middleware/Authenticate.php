@@ -26,7 +26,7 @@ class Authenticate implements Middleware
             }
         }
 
-        if ($request->isAjax() || $request->wantsJson()) {
+        if ($request->prefersJsonResponse() || $request->wantsJson()) {
             throw new HttpResponseException('Unauthenticated', 401);
         }
 
@@ -44,8 +44,6 @@ class Authenticate implements Middleware
     public function setIntendedUrl(Request $request): void
     {
         if ($request->getMethod() === 'GET') {
-            // Save the full URL to the session under 'url.intended'
-            // for future redirection (e.g., after login)
             $request->session()->put('url.intended', $request->fullUrl());
         }
     }
