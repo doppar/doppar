@@ -1,5 +1,13 @@
 # Release Notes
 
+## v4.3.1 - 2026-12-15
+
+### What's Changed
+
+* Redirect Inertia guests to the login page instead of returning 401 by [@techmahedy](https://github.com/techmahedy) in https://github.com/doppar/doppar/pull/71
+
+**Full Changelog**: https://github.com/doppar/doppar/compare/v4.3.0...v4.3.1
+
 ## v4.3.0 - 2026-12-15
 
 ### What's Changed
