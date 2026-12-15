@@ -23,6 +23,7 @@ return [
     'same_as' => 'The :attribute and the :other value should be same.',
     'file' => [
         'required' => 'The :attribute file is required.',
+        'uploaded' => 'The :attribute failed to upload.',
         'image' => 'The :attribute must be an image.',
         'mimes' => 'The :attribute must be a file of type :values.',
         'dimensions' => [
@@ -31,7 +32,7 @@ return [
             'max_width' => 'The :attribute must have a maximum width of :max_width pixels.',
             'max_height' => 'The :attribute must have a maximum height of :max_height pixels.',
         ],
-        'max' => 'The :attribute may not be greater than :max kilobytes.',
+        'max' => 'The :attribute may not be greater than :max.',
     ],
     'alpha'       => 'The :attribute may only contain letters.',
     'alpha_num'   => 'The :attribute may only contain letters and numbers.',
