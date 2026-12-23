@@ -118,12 +118,12 @@ return [
     | bootstrap core application services and register important bindings. Launchers
     | are loaded in the order they are listed below.
     |
-    | Additional launchers may be added for specific user implemented features and for packages.
+    | The launchers of installed packages are found automatically and load before
+    | these, so a launcher listed here can replace the services of a package.
     |
     */
     "launchers" => [
         App\Launchers\AppLauncher::class,
-        \Doppar\Insight\ProfilerLauncher::class,
     ],
 
     /*
