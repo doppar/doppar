@@ -1,5 +1,13 @@
 # Release Notes
 
+## v4.4.0 - 2026-12-23
+
+### What's Changed
+
+* Discover package launchers automatically by [@techmahedy](https://github.com/techmahedy) in https://github.com/doppar/doppar/pull/72
+
+**Full Changelog**: https://github.com/doppar/doppar/compare/v4.3.1...v4.4.0
+
 ## v4.3.1 - 2026-12-15
 
 ### What's Changed
