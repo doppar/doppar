@@ -10,10 +10,10 @@
     ],
     "require": {
         "php": "^8.5",
-        "doppar/framework": "4.*",
-        "doppar/insight": "4.*"
+        "doppar/framework": "4.*"
     },
     "require-dev": {
+        "doppar/insight": "4.*",
         "fakerphp/faker": "^1.24",
         "mockery/mockery": "^1.6",
         "phpunit/phpunit": "^13.2"
@@ -46,6 +46,9 @@
         ],
         "test": [
             "@php pool config:clear --ansi"
+        ],
+        "post-autoload-dump": [
+            "Phaseolies\\Installer::postAutoloadDump"
         ],
         "post-create-project-cmd": [
             "Phaseolies\\Installer::postCreateProject",
